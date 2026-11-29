@@ -7,7 +7,7 @@
   },
   "metadata": {
     "description": "Claude Code plugins for Hebrish (hebrish.app), on-device English dictation that writes Hebrew words correctly: install, set up and troubleshoot the app, and transcribe through its local API.",
-    "version": "0.2.0"
+    "version": "0.2.1"
   },
   "plugins": [
     {
@@ -17,7 +17,7 @@
         "repo": "Hebrish-ASR/Hebrish-Agent-Skills"
       },
       "description": "For Hebrish users: install, set up and troubleshoot the Hebrish dictation app on Linux (Ubuntu), and transcribe audio files on the computer through the desktop app's local API. The same skills are published in the open Agent Skills format.",
-      "version": "1.2.0",
+      "version": "1.6.2",
       "author": {
         "name": "Daniel Rosehill",
         "url": "https://hebrish.app"
