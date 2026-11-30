@@ -6,8 +6,8 @@
     "url": "https://hebrish.app"
   },
   "metadata": {
-    "description": "Claude Code plugins for Hebrish (hebrish.app), on-device English dictation that writes Hebrew words correctly: install, set up and troubleshoot the app, and transcribe through its local API.",
-    "version": "0.2.1"
+    "description": "Claude Code plugins for Hebrish (hebrish.app), on-device English dictation that writes Hebrew words correctly: install, set up and troubleshoot the app, and transcribe through its local API; and for its companion ASR Mic Tuner: install it, tune and benchmark microphones, and build an ASR effects-chain preset per microphone.",
+    "version": "0.3.0"
   },
   "plugins": [
     {
@@ -35,6 +35,35 @@
         "./skills/install-hebrish-linux",
         "./skills/troubleshoot-hebrish-linux",
         "./skills/transcribe-with-hebrish"
+      ]
+    },
+    {
+      "name": "asr-mic-tuner",
+      "source": {
+        "source": "github",
+        "repo": "Hebrish-ASR/ASR-Mic-Tuner"
+      },
+      "description": "For ASR Mic Tuner users (Linux/PipeWire microphone gain and input effects for speech recognition): install the app, tune a microphone's gain, benchmark microphones, and build an effects-chain preset for one microphone judged by real transcription (WER of raw vs processed takes of known sentences).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "url": "https://hebrish.app"
+      },
+      "category": "Setup",
+      "tags": [
+        "asr-mic-tuner",
+        "microphone",
+        "pipewire",
+        "linux",
+        "dictation",
+        "speech-recognition"
+      ],
+      "strict": false,
+      "skills": [
+        "./skills/install-asr-mic-tuner",
+        "./skills/tune-microphone",
+        "./skills/benchmark-microphone",
+        "./skills/create-asr-preset"
       ]
     }
   ]

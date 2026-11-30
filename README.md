@@ -11,11 +11,13 @@ In Claude Code:
 ```
 /plugin marketplace add Hebrish-ASR/Hebrish-Claude-Plugins
 /plugin install hebrish-setup@hebrish
+/plugin install asr-mic-tuner@hebrish
 ```
 
 | Plugin | For | Skills |
 | --- | --- | --- |
 | `hebrish-setup` | People using the app: install and fix it on Linux | install, troubleshoot, transcribe with the local API (from [Hebrish-Agent-Skills](https://github.com/Hebrish-ASR/Hebrish-Agent-Skills)) |
+| `asr-mic-tuner` | People using [ASR Mic Tuner](https://github.com/Hebrish-ASR/ASR-Mic-Tuner), the Linux mic tuner for dictation | install, tune a mic's gain, benchmark mics, build an effects-chain preset per mic scored by WER (skills live in the app repo) |
 
 ## The maintainer plugin is gone (2026-11-09)
 
