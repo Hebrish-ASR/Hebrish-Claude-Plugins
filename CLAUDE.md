@@ -3,8 +3,9 @@
 The `hebrish` Claude Code marketplace (Hebrish-ASR/Hebrish-Claude-Plugins). **Public.** Read
 [AUTHORING.md](AUTHORING.md) before adding a skill.
 
-- It lists one plugin, `hebrish-setup`, which is not in this repo: the marketplace points at
-  Hebrish-ASR/Hebrish-Agent-Skills (`strict: false`, skills listed in `marketplace.json`). Edit
+- It lists two plugins, neither in this repo (each entry points at its own repo):
+  `asr-mic-tuner` (Hebrish-ASR/ASR-Mic-Tuner, skills in its `skills/`) and `hebrish-setup`,
+  at Hebrish-ASR/Hebrish-Agent-Skills (`strict: false`, skills listed in `marketplace.json`). Edit
   those skills there, then bump its `version` in `.claude-plugin/marketplace.json` and run
   `claude plugin validate .`.
 - It also lists `asr-mic-tuner` (added 2026-11-30), likewise not in this repo: it points at
